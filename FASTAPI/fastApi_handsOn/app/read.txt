@@ -1,0 +1,3 @@
+Requirement for learning
+- Python (fundamentals to intermediate)
+- Understanding about API
